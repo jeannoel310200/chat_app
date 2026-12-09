@@ -37,6 +37,7 @@ class Register(Base, UUIDstampz):
     register_sent_code_email: Mapped[bool] = mapped_column(
         Boolean, nullable=False, default=False
     )
+
     is_verified_after_register: Mapped[bool] = mapped_column(
         Boolean, nullable=False, default=False
     )

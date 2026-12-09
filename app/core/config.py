@@ -19,16 +19,9 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = Field(..., alias="ACCESS_TOKEN_EXPIRE_MINUTES")
     refresh_token_expire_days: int = Field(..., alias="REFRESH_TOKEN_EXPIRE_DAYS")
 
-    allowed_origins: list[str] = Field(..., alias="ALLOWED_ORIGINS")
-
-    auto_create_tables: bool = Field(..., alias="AUTO_CREATE_TABLES")
-    base_url: str = Field(..., alias="BASE_URL")
-
-    admin_username: str | None = Field(alias="ADMIN_USERNAME")
-    admin_email: str | None = Field(alias="ADMIN_EMAIL")
-    admin_password: str | None = Field(alias="ADMIN_PASSWORD")
 
     # ---- CONFIGURATION MAIL (Optionnels désormais) ----
+
     mail_username: str | None = Field(alias="MAIL_USERNAME")
     mail_password: str | None = Field(alias="MAIL_PASSWORD")
     mail_from: str | None = Field(alias="MAIL_FROM")

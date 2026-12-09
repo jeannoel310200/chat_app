@@ -8,9 +8,5 @@ class UserRead(BaseModel):
     first_name: str
     last_name: str
     email: str
-    gender: str
-    role: str
-    country: str
-    city: str
     created_at: datetime
     updated_at: datetime
