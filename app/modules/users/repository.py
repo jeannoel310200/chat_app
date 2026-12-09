@@ -1,6 +1,7 @@
-from app.modules.users.model import User
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.modules.users.model import User
 
 
 class UserRepository:

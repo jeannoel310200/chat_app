@@ -68,9 +68,6 @@ class RegisterService:
                 "register_last_name": payload.last_name,
                 "register_email": payload.email,
                 "register_password": hash_password(payload.password),
-                "register_gender": payload.gender,
-                "register_country": payload.country,
-                "register_city": payload.city,
                 "register_code": code_verification,
             }
         )
@@ -88,11 +85,6 @@ class RegisterService:
                     "last_name": create.register_last_name,
                     "email": create.register_email,
                     "hashed_password": create.register_password,
-                    "gender": create.register_gender,
-                    "country": create.register_country,
-                    "city": create.register_city,
-                    "role": create.register_role,
-                    "gender": create.register_gender,
                 }
             )
             await self.register_repo.delete(create)
@@ -134,11 +126,6 @@ class RegisterService:
                 "last_name": check.register_last_name,
                 "email": check.register_email,
                 "hashed_password": check.register_password,
-                "gender": check.register_gender,
-                "country": check.register_country,
-                "city": check.register_city,
-                "role": check.register_role,
-                "gender": check.register_gender,
             }
         )
         await self.register_repo.delete(check)
