@@ -4,6 +4,8 @@ from sqlalchemy import engine_from_config
 from sqlalchemy import pool,make_url
 
 from app.db.base import Base
+from app.modules.users.model import User
+from app.modules.register.model import Register
 from app.core.config import get_settings
 
 from alembic import context
